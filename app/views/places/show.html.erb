@@ -1,0 +1,22 @@
+<h1><%= @the_place["name"] %></h1>
+
+<p>
+  <a href="/places">Back to all places</a>
+</p>
+
+<h2>Entries</h2>
+
+<p>
+  <a href="/entries/new?place_id=<%= @the_place["id"] %>">Add a new entry</a>
+</p>
+
+<ul>
+  <% for an_entry in @list_of_entries %>
+    <li>
+      <strong><%= an_entry["title"] %></strong>
+      (<%= an_entry["occurred_on"] %>)
+      <br>
+      <%= an_entry["description"] %>
+    </li>
+  <% end %>
+</ul>

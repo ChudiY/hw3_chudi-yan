@@ -1,0 +1,13 @@
+<h1>Places</h1>
+
+<p>
+  <a href="/places/new">Add a new place</a>
+</p>
+
+<ul>
+  <% for a_place in @list_of_places %>
+    <li>
+      <a href="/places/<%= a_place["id"] %>"><%= a_place["name"] %></a>
+    </li>
+  <% end %>
+</ul>
